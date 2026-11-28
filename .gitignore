@@ -1,0 +1,14 @@
+# Captures générées par tools/check.py
+shots/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
